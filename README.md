@@ -22,12 +22,12 @@ Become research-ready in **World Models, PINNs, RL, AI Architectures**
 ## 📅 **12-Month Roadmap (6–12 Months to Research-Ready)**  
 
 ### **Phase 1: Foundations (Weeks 1–8)**  
-| Topic | Resources | Milestone |
-|-------|-----------|---------|
-| **Linear Algebra** | 3Blue1Brown | Solve matrix equations by hand |
-| **Calculus 3 + Diff Eqs** | 3B1B + MIT 18.03 | Derive heat equation |
-| **Probability** | StatQuest + *Blitzstein* | Simulate Gaussian processes |
-| **PyTorch Basics** | Karpathy *Zero to Hero* | Train MLP on MNIST |
+| Topic | Resources | Milestone | Done |
+|-------|-----------|---------| Y |
+| **Linear Algebra** | 3Blue1Brown | Solve matrix equations by hand | Y |
+| **Calculus 3 + Diff Eqs** | 3B1B + MIT 18.03 | Derive heat equation | |
+| **Probability** | StatQuest + *Blitzstein* | Simulate Gaussian processes | |
+| **PyTorch Basics** | Karpathy *Zero to Hero* | Train MLP on MNIST | |
 
 > **Project:** Build a **neural PDE solver (1D heat)** analytically + numerically.
 
