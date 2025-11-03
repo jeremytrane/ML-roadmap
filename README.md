@@ -23,7 +23,7 @@ Become research-ready in **World Models, PINNs, RL, AI Architectures**
 
 ### **Phase 1: Foundations (Weeks 1–8)**  
 | Topic | Resources | Milestone | Done |
-|-------|-----------|---------| Y |
+|-------|-----------|---------|-----|
 | **Linear Algebra** | 3Blue1Brown | Solve matrix equations by hand | Y |
 | **Calculus 3 + Diff Eqs** | 3B1B + MIT 18.03 | Derive heat equation | |
 | **Probability** | StatQuest + *Blitzstein* | Simulate Gaussian processes | |
